@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "design-system-tokens",
+    "title": "从零搭建可演进的设计系统：令牌分层与主题切换",
+    "date": "2026-11-18",
+    "category": "前端工程",
+    "tags": ["Design System", "CSS Variables", "架构"],
+    "featured": true,
+    "cover": "/assets/media/blog-1.svg",
+    "summary": "聊一聊我们如何用三层 CSS 变量支撑 8 条业务线的品牌换肤，同时把样式维护成本压到最低。",
+    "content": "## 为什么需要令牌分层\n\n设计系统最容易失控的地方，是「颜色值直接散落在组件里」。一旦品牌色调整，就要全局搜索替换，还容易漏掉边界状态。\n\n我们把令牌分成三层：\n\n1. **基础令牌（Primitive）**：`--a-indigo-500: #6366f1`，只描述值，不表达用途\n2. **语义令牌（Semantic）**：`--a-color-primary: var(--a-indigo-500)`，描述角色\n3. **组件令牌（Component）**：`--a-btn-bg: var(--a-color-primary)`，允许局部覆盖\n\n```css\n:root {\n  --a-indigo-500: #6366f1;\n  --a-color-primary: var(--a-indigo-500);\n}\n\n[data-theme='dark'] {\n  --a-color-primary: #818cf8;\n}\n```\n\n## 主题切换的最小实现\n\n真正省心的地方在于：组件只消费组件令牌，业务方改主题只需要换一层变量。\n\n> 好的抽象不是增加层级，而是让变化发生在正确的位置。\n\n### 落地 checklist\n\n- [x] 所有颜色、圆角、间距均走变量\n- [x] 对比度自动化校验（WCAG AA）\n- [x] Figma 变量与代码令牌自动同步\n- [ ] 支持用户自定义字号与动效偏好\n\n## 小结\n\n令牌分层听起来简单，难点在于团队约定与长期治理。把「禁止硬编码色值」写进 lint 规则，比写十篇规范文档都有效。"
+  },
+  {
+    "slug": "local-first-notes",
+    "title": "Local-first 应用实践：为什么我把笔记数据全部放回本地",
+    "date": "2026-09-06",
+    "category": "产品设计",
+    "tags": ["Local-first", "Markdown", "独立开发"],
+    "featured": false,
+    "cover": "/assets/media/blog-2.svg",
+    "summary": "从云端数据库迁移到本地 Markdown 文件之后，我重新理解了「数据属于用户」这句话的重量。",
+    "content": "## 一次迁移的起因\n\n去年我的笔记服务因为provider调整停了两天。那两天我第一次真切地意识到：**我写了四年的东西，自己却打不开**。\n\n于是有了 FlowNote 的雏形：工作区就是一个普通文件夹，每篇笔记都是一个 `.md` 文件。\n\n## 本地优先带来的三个变化\n\n- **速度**：打开即写，没有网络往返，没有加载动画\n- **自由度**：可以用 Git 做版本管理，用 ripgrep 搜索，用任何编辑器打开\n- **心态**：不再担心服务关停，同步变成「可选增强」而非「必需依赖」\n\n```text\nworkspace/\n├── 2026-09-06-local-first.md\n└── assets/\n    └── demo.mp4\n```\n\n## 同步仍然是需要的\n\n本地优先不等于拒绝同步。我把同步做成可选插件，内容在离开设备前完成端到端加密，服务端只保存密文块。\n\n### 一点提醒\n\n做本地优先应用时，**数据格式的可读性**比任何性能优化都重要。今天能被文本编辑器打开的数据，十年后依然能被打开。"
+  },
+  {
+    "slug": "web-vitals-in-production",
+    "title": "在生产环境真正用好 Web Vitals：采样、归因与优化闭环",
+    "date": "2026-06-21",
+    "category": "性能优化",
+    "tags": ["Web Vitals", "监控", "性能"],
+    "featured": false,
+    "cover": "/assets/media/blog-3.svg",
+    "summary": "实验室分数漂亮不代表用户体验好。分享我们如何用真实用户数据定位并解决首屏性能瓶颈。",
+    "content": "## 实验室数据 vs 真实用户\n\nLighthouse 跑 100 分，线上 P75 LCP 却超过 3 秒——这是很多项目的常态。差异来自设备性能、网络环境和第三方脚本。\n\n## 采集时最容易踩的坑\n\n1. 只采平均值，忽略 P75 / P95\n2. 没有区分页面类型，首页与详情页混在一起统计\n3. 采样率过高导致上报接口成为新的性能负担\n\n```ts\ninitPulse({\n  endpoint: '/collect',\n  appId: 'web',\n  sampleRate: 0.15,\n  beforeSend(event) {\n    delete event.urlQuery // 脱敏\n    return event\n  }\n})\n```\n\n## 归因比数字更重要\n\n指标只是线索。我们把 LCP 元素类型、资源加载时序、长任务列表一起上报，才能回答「到底慢在哪」。\n\n| 指标 | 常见元凶 | 优先排查 |\n| --- | --- | --- |\n| LCP | 大图 / 阻塞字体 | preload、响应式图片 |\n| INP | 长任务、过大 JS | 代码分割、调度让出 |\n| CLS | 无尺寸图片、动态插入 | 预留占位空间 |\n\n## 建立闭环\n\n把监控接入发版流程：每次灰度发布对比核心指标的 P75，出现回退自动阻断放量。性能由此从「事后救火」变成「日常约束」。"
+  }
+]

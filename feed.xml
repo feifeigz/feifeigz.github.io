@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>林知行 · 动态简历</title>
+  <link>/</link>
+  <description>全栈工程师与独立开发者的个人主页：项目专题站、技术博客、经历与荣誉</description>
+  <language>zh-CN</language>
+    <item>
+      <title>从零搭建可演进的设计系统：令牌分层与主题切换</title>
+      <link>/blog/design-system-tokens/</link>
+      <guid>/blog/design-system-tokens/</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <description>聊一聊我们如何用三层 CSS 变量支撑 8 条业务线的品牌换肤，同时把样式维护成本压到最低。</description>
+    </item>
+    <item>
+      <title>Local-first 应用实践：为什么我把笔记数据全部放回本地</title>
+      <link>/blog/local-first-notes/</link>
+      <guid>/blog/local-first-notes/</guid>
+      <pubDate>Sun, 06 Sep 2026 00:00:00 GMT</pubDate>
+      <description>从云端数据库迁移到本地 Markdown 文件之后，我重新理解了「数据属于用户」这句话的重量。</description>
+    </item>
+    <item>
+      <title>在生产环境真正用好 Web Vitals：采样、归因与优化闭环</title>
+      <link>/blog/web-vitals-in-production/</link>
+      <guid>/blog/web-vitals-in-production/</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 GMT</pubDate>
+      <description>实验室分数漂亮不代表用户体验好。分享我们如何用真实用户数据定位并解决首屏性能瓶颈。</description>
+    </item>
+</channel></rss>

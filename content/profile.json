@@ -1,0 +1,101 @@
+{
+  "name": "林知行",
+  "enName": "Zhixing Lin",
+  "title": "全栈工程师 · 独立开发者",
+  "tagline": "把复杂的问题，做成简单好用的产品。",
+  "avatar": "/assets/media/avatar.svg",
+  "cover": "/assets/media/cover.svg",
+  "location": "中国 · 上海",
+  "email": "hello@example.com",
+  "availability": "开放全职机会与技术合作",
+  "bio": "我是一名专注于 Web 工程与开发者工具的全栈工程师，喜欢从 0 到 1 打磨产品，也乐于维护长期演进的开源项目。过去几年里，我参与过大型中后台系统、低代码平台与设计系统的建设，主导过多个从需求调研到上线运营的完整项目。\n\n我相信好的软件应该克制、可靠、易维护：清晰的抽象、完整的文档、可复用的组件，以及一点点对细节的执念。工作之外我会写技术博客、录开源项目演示视频，也会偶尔做点有趣的小工具。",
+  "stats": [
+    {
+      "value": "6+",
+      "label": "年工程经验"
+    },
+    {
+      "value": "12",
+      "label": "开源项目"
+    },
+    {
+      "value": "38",
+      "label": "技术文章"
+    },
+    {
+      "value": "3.2k",
+      "label": "GitHub Stars"
+    }
+  ],
+  "skills": [
+    {
+      "group": "前端工程",
+      "items": [
+        "TypeScript",
+        "React",
+        "Vue 3",
+        "Next.js",
+        "Vite",
+        "Tailwind CSS",
+        "WebGL"
+      ]
+    },
+    {
+      "group": "后端与架构",
+      "items": [
+        "Node.js",
+        "Go",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "Kubernetes",
+        "GraphQL"
+      ]
+    },
+    {
+      "group": "工程与协作",
+      "items": [
+        "CI/CD",
+        "自动化测试",
+        "性能优化",
+        "Design System",
+        "技术写作"
+      ]
+    }
+  ],
+  "socials": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/",
+      "icon": "github"
+    },
+    {
+      "label": "邮箱",
+      "url": "mailto:hello@example.com",
+      "icon": "mail"
+    },
+    {
+      "label": "掘金",
+      "url": "https://juejin.cn/",
+      "icon": "globe"
+    },
+    {
+      "label": "RSS",
+      "url": "/feed.xml",
+      "icon": "rss"
+    }
+  ],
+  "contact": {
+    "email": "hello@example.com",
+    "wechat": "zhixing_dev",
+    "phone": "",
+    "github": "https://github.com/",
+    "location": "中国 · 上海 · 徐汇区",
+    "qrcode": "/assets/media/wechat-qr.svg",
+    "note": "欢迎交流技术、开源合作或全职机会，一般会在 24 小时内回复邮件。"
+  },
+  "resume": {
+    "url": "",
+    "label": "下载 PDF 简历"
+  }
+}
