@@ -1,101 +1,44 @@
 {
-  "name": "林知行",
-  "enName": "Zhixing Lin",
-  "title": "全栈工程师 · 独立开发者",
-  "tagline": "把复杂的问题，做成简单好用的产品。",
+  "name": "吕飞",
+  "enName": "Fei Lv",
+  "title": "AI 应用开发（实习）",
+  "tagline": "从需求、接口到页面联调，持续记录 AI 应用开发的学习过程。",
   "avatar": "/assets/media/avatar.svg",
   "cover": "/assets/media/cover.svg",
-  "location": "中国 · 上海",
-  "email": "hello@example.com",
-  "availability": "开放全职机会与技术合作",
-  "bio": "我是一名专注于 Web 工程与开发者工具的全栈工程师，喜欢从 0 到 1 打磨产品，也乐于维护长期演进的开源项目。过去几年里，我参与过大型中后台系统、低代码平台与设计系统的建设，主导过多个从需求调研到上线运营的完整项目。\n\n我相信好的软件应该克制、可靠、易维护：清晰的抽象、完整的文档、可复用的组件，以及一点点对细节的执念。工作之外我会写技术博客、录开源项目演示视频，也会偶尔做点有趣的小工具。",
+  "location": "江苏科技大学 · 本科在读",
+  "email": "3034578130@qq.com",
+  "availability": "寻找 AI 应用开发实习机会",
+  "bio": "我是江苏科技大学信息安全专业 2024 级本科生，希望从事 AI 应用开发实习。\n\n有前端与 Python 后端的项目实践，做过视频播放网站与实时聊天应用；近阶段转向大模型应用方向，完成 RAG 知识库问答与智能体工具调用两个实践，能够完成从需求、接口到页面联调的流程，并对检索与工具调用效果做简单评测。信息安全背景提供了 Web 安全与身份认证基础。\n\n当前在学 Python 后端与大模型应用开发，习惯用 Markdown 记录学习过程，也把项目与笔记整理在这个个人网站上。",
   "stats": [
-    {
-      "value": "6+",
-      "label": "年工程经验"
-    },
-    {
-      "value": "12",
-      "label": "开源项目"
-    },
-    {
-      "value": "38",
-      "label": "技术文章"
-    },
-    {
-      "value": "3.2k",
-      "label": "GitHub Stars"
-    }
+    { "value": "4", "label": "个实践项目" },
+    { "value": "2", "label": "个大模型方向实践" },
+    { "value": "2028", "label": "预计毕业年份" },
+    { "value": "CET-4", "label": "英语水平" }
   ],
   "skills": [
-    {
-      "group": "前端工程",
-      "items": [
-        "TypeScript",
-        "React",
-        "Vue 3",
-        "Next.js",
-        "Vite",
-        "Tailwind CSS",
-        "WebGL"
-      ]
-    },
-    {
-      "group": "后端与架构",
-      "items": [
-        "Node.js",
-        "Go",
-        "PostgreSQL",
-        "Redis",
-        "Docker",
-        "Kubernetes",
-        "GraphQL"
-      ]
-    },
-    {
-      "group": "工程与协作",
-      "items": [
-        "CI/CD",
-        "自动化测试",
-        "性能优化",
-        "Design System",
-        "技术写作"
-      ]
-    }
+    { "group": "编程语言", "items": ["Python（主要）", "Java（面向对象、Socket、多线程）", "HTML", "CSS", "JavaScript"] },
+    { "group": "大模型应用", "items": ["LLM API 调用", "Prompt 设计", "Function Calling 与工具调用", "上下文管理", "RAG：文档切分、关键词检索、引用与证据不足拒答"] },
+    { "group": "后端与前端", "items": ["Python HTTP 接口（上传、列表、读取）", "文件上传与校验", "前后端联调", "HTML/CSS/JS 页面布局与交互", "video 视频播放、列表与加载/空状态处理"] },
+    { "group": "网络与信息安全", "items": ["Socket 编程与多线程", "消息协议", "在学 Web 安全（XSS、SQL 注入）", "身份认证与密码哈希"] },
+    { "group": "工具与协作", "items": ["Git", "GitHub", "VS Code", "Markdown 笔记", "个人网站（技术博客）"] }
   ],
   "socials": [
-    {
-      "label": "GitHub",
-      "url": "https://github.com/",
-      "icon": "github"
-    },
-    {
-      "label": "邮箱",
-      "url": "mailto:hello@example.com",
-      "icon": "mail"
-    },
-    {
-      "label": "掘金",
-      "url": "https://juejin.cn/",
-      "icon": "globe"
-    },
-    {
-      "label": "RSS",
-      "url": "/feed.xml",
-      "icon": "rss"
-    }
+    { "label": "GitHub", "url": "https://github.com/feifeigz", "icon": "github" },
+    { "label": "邮箱", "url": "mailto:3034578130@qq.com", "icon": "mail" },
+    { "label": "个人网站", "url": "https://feifeigz.github.io/", "icon": "globe" },
+    { "label": "RSS", "url": "/feed.xml", "icon": "rss" }
   ],
   "contact": {
-    "email": "hello@example.com",
-    "wechat": "zhixing_dev",
-    "phone": "",
-    "github": "https://github.com/",
-    "location": "中国 · 上海 · 徐汇区",
-    "qrcode": "/assets/media/wechat-qr.svg",
-    "note": "欢迎交流技术、开源合作或全职机会，一般会在 24 小时内回复邮件。"
+    "email": "3034578130@qq.com",
+    "wechat": "",
+    "phone": "18395110286",
+    "github": "https://github.com/feifeigz",
+    "location": "江苏科技大学 · 本科在读",
+    "qrcode": "",
+    "note": "欢迎交流 AI 应用开发、实习机会与技术问题，邮件联系最快。"
   },
   "resume": {
-    "url": "",
-    "label": "下载 PDF 简历"
+    "url": "/assets/media/lvfei-resume.pdf",
+    "label": "下载简历 PDF"
   }
 }

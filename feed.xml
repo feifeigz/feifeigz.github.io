@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
-  <title>林知行 · 动态简历</title>
+  <title>吕飞 · AI 应用开发实习 · 动态简历</title>
   <link>https://feifeigz.github.io/</link>
-  <description>全栈工程师与独立开发者的个人主页：项目专题站、技术博客、经历与荣誉</description>
+  <description>吕飞的个人动态简历：AI 应用开发方向实践、RAG 知识库与智能体工具调用、视频播放网站与实时聊天项目、技术博客</description>
   <language>zh-CN</language>
     <item>
-      <title>从零搭建可演进的设计系统：令牌分层与主题切换</title>
-      <link>https://feifeigz.github.io/blog/design-system-tokens/</link>
-      <guid>https://feifeigz.github.io/blog/design-system-tokens/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <description>聊一聊我们如何用三层 CSS 变量支撑 8 条业务线的品牌换肤，同时把样式维护成本压到最低。</description>
+      <title>RAG 知识库问答：让模型依据资料回答，证据不足就拒答</title>
+      <link>https://feifeigz.github.io/blog/rag-grounded-answering/</link>
+      <guid>https://feifeigz.github.io/blog/rag-grounded-answering/</guid>
+      <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
+      <description>记录 RAG 方向实践中的最小可运行流程：文档切分、关键词索引、上下文拼装与拒答策略，以及用标注问题做评测的体会。</description>
     </item>
     <item>
-      <title>Local-first 应用实践：为什么我把笔记数据全部放回本地</title>
-      <link>https://feifeigz.github.io/blog/local-first-notes/</link>
-      <guid>https://feifeigz.github.io/blog/local-first-notes/</guid>
-      <pubDate>Sun, 06 Sep 2026 00:00:00 GMT</pubDate>
-      <description>从云端数据库迁移到本地 Markdown 文件之后，我重新理解了「数据属于用户」这句话的重量。</description>
+      <title>视频播放网站的前后端联调：上传校验、列表与播放状态</title>
+      <link>https://feifeigz.github.io/blog/video-site-fullstack-debug/</link>
+      <guid>https://feifeigz.github.io/blog/video-site-fullstack-debug/</guid>
+      <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
+      <description>把 Python 上传接口和 HTML5 video 播放器串起来的过程记录：路径、跨域、资源释放与空状态提示。</description>
     </item>
     <item>
-      <title>在生产环境真正用好 Web Vitals：采样、归因与优化闭环</title>
-      <link>https://feifeigz.github.io/blog/web-vitals-in-production/</link>
-      <guid>https://feifeigz.github.io/blog/web-vitals-in-production/</guid>
-      <pubDate>Sun, 21 Jun 2026 00:00:00 GMT</pubDate>
-      <description>实验室分数漂亮不代表用户体验好。分享我们如何用真实用户数据定位并解决首屏性能瓶颈。</description>
+      <title>用长度前缀与消息类型解决 TCP 粘包：仿微信聊天实践</title>
+      <link>https://feifeigz.github.io/blog/socket-message-protocol/</link>
+      <guid>https://feifeigz.github.io/blog/socket-message-protocol/</guid>
+      <pubDate>Wed, 10 Dec 2025 00:00:00 GMT</pubDate>
+      <description>在局域网实时聊天项目里，如何从零设计消息协议、安排服务端与客户端线程，并加入心跳与断线重连。</description>
     </item>
 </channel></rss>

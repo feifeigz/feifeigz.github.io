@@ -251,7 +251,7 @@
 
       '<section class="section" id="awards"><div class="container"><div class="section-head"><div>' +
         '<div class="eyebrow">Honors &amp; Awards</div><h2 class="section-title">荣誉与奖项</h2></div></div>' +
-        '<div class="award-grid">' + awards + '</div></div></section>' +
+        (awards ? '<div class="award-grid">' + awards + '</div>' : '<div class="empty">暂未填写荣誉奖项，可在本地编辑工具中补充</div>') + '</div></section>' +
 
       '<section class="section" id="blog"><div class="container"><div class="section-head"><div>' +
         '<div class="eyebrow">Writing</div><h2 class="section-title">最新博客</h2>' +
@@ -262,7 +262,7 @@
 
       '<section class="section" id="contact"><div class="container"><div class="section-head"><div>' +
         '<div class="eyebrow">Contact</div><h2 class="section-title">联系方式</h2></div></div>' +
-        '<div class="contact-box"><div><h3 style="margin:0 0 8px;font-size:22px">聊聊下一步合作</h3>' +
+        '<div class="contact-box"' + (p.contact && p.contact.qrcode ? '' : ' style="grid-template-columns:1fr"') + '><div><h3 style="margin:0 0 8px;font-size:22px">聊聊下一步合作</h3>' +
         '<p class="muted" style="margin:0">' + E((p.contact && p.contact.note) || '') + '</p>' +
         '<div class="hero-cta" style="margin:20px 0 0">' +
           (p.contact && p.contact.email ? '<a class="btn btn-primary" href="mailto:' + E(p.contact.email) + '">发送邮件 ' + icon('mail') + '</a>' : '') +
@@ -271,9 +271,9 @@
           [['邮箱', p.contact && p.contact.email], ['微信', p.contact && p.contact.wechat], ['电话', p.contact && p.contact.phone], ['所在地', p.contact && p.contact.location]]
             .filter(function (x) { return x[1]; })
             .map(function (x) { return '<div class="contact-item"><small>' + E(x[0]) + '</small><strong>' + E(x[1]) + '</strong></div>'; }).join('') +
-        '</div></div><div class="contact-qr">' +
-          (p.contact && p.contact.qrcode ? '<img src="' + E(assetUrl(p.contact.qrcode)) + '" alt="联系二维码" data-zoom="1">' : '') +
-          '<p>扫码添加微信 / 查看联系方式</p></div></div>' +
+        '</div></div>' +
+        (p.contact && p.contact.qrcode ? '<div class="contact-qr"><img src="' + E(assetUrl(p.contact.qrcode)) + '" alt="联系二维码" data-zoom="1"><p>扫码添加微信 / 查看联系方式</p></div>' : '') +
+        '</div></div>' +
       '</div></section>';
 
     // Project filtering

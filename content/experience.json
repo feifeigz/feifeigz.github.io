@@ -1,82 +1,20 @@
 {
   "timeline": [
     {
-      "type": "work",
-      "company": "星河科技 · 平台工程部",
-      "role": "高级前端工程师 / 技术负责人",
-      "period": "2023.04 — 至今",
-      "location": "上海",
-      "logo": "/assets/media/company-a.svg",
-      "summary": "负责企业级研发效能平台与内部设计系统，服务 400+ 研发同学。",
-      "highlights": [
-        "主导低代码表单引擎重构，页面首屏加载时间从 3.4s 降至 0.9s，配置效率提升 60%",
-        "搭建统一组件库与文档站，覆盖 60+ 组件，跨 8 条业务线复用率超过 85%",
-        "推动前端监控与自动化回归体系落地，线上故障率同比下降 42%"
-      ],
-      "tags": ["TypeScript", "React", "Design System", "架构治理"]
-    },
-    {
-      "type": "work",
-      "company": "云帆数据",
-      "role": "全栈工程师",
-      "period": "2020.07 — 2023.03",
-      "location": "杭州",
-      "logo": "/assets/media/company-b.svg",
-      "summary": "参与数据可视化分析平台从 0 到 1 的建设，负责实时查询与可视化编辑模块。",
-      "highlights": [
-        "设计基于 WebSocket 的实时指标推送链路，支持单实例 5000+ 并发连接",
-        "实现拖拽式仪表盘编辑器，沉淀 20+ 图表模板并开放插件机制",
-        "主导开源内部工具链，累计获得 1.2k Stars"
-      ],
-      "tags": ["Vue 3", "Go", "WebSocket", "数据可视化"]
-    },
-    {
       "type": "education",
-      "company": "华东理工大学",
-      "role": "计算机科学与技术 · 本科",
-      "period": "2016.09 — 2020.06",
-      "location": "上海",
+      "company": "江苏科技大学",
+      "role": "信息安全 · 本科（2024 级）",
+      "period": "2024.09 — 至今（预计 2028.06 毕业）",
+      "location": "江苏",
       "logo": "/assets/media/school.svg",
-      "summary": "主修软件工程、分布式系统与人机交互；校 ACM 队成员。",
+      "summary": "在学内容：程序设计、计算机网络、信息安全相关课程；当前学习 Python 后端与大模型应用开发。英语：大学英语四级（CET-4）。",
       "highlights": [
-        "毕业设计：《面向多端自适应的可视化搭建框架》获校级优秀毕业设计",
-        "连续三年获得校级一等奖学金"
+        "基础练习：做过仿 QQ 登录界面、五子棋、画图板等界面与小游戏练习，熟悉事件监听与绘制机制",
+        "当前方向：Python 后端与大模型应用开发，完成 RAG 知识库问答与智能体工具调用两个方向实践",
+        "信息安全背景提供了 Web 安全与身份认证基础"
       ],
-      "tags": ["GPA 3.8/4.0", "ACM", "优秀毕业设计"]
+      "tags": ["信息安全", "Python", "大模型应用", "CET-4"]
     }
   ],
-  "awards": [
-    {
-      "title": "GitHub Star 项目 · Aurora UI 年度精选",
-      "issuer": "开源社区",
-      "year": "2025",
-      "level": "社区荣誉",
-      "description": "组件库被收录进多个中文开源年度榜单，累计 2,400+ Stars。",
-      "certificate": "/assets/media/award-1.svg"
-    },
-    {
-      "title": "公司年度技术创新奖 · 一等奖",
-      "issuer": "星河科技",
-      "year": "2024",
-      "level": "公司级",
-      "description": "表彰在研发效能平台与设计系统 unification 中的突出贡献。",
-      "certificate": "/assets/media/award-2.svg"
-    },
-    {
-      "title": "全国大学生软件创新大赛 · 银奖",
-      "issuer": "教育部高等学校计算机类专业教学指导委员会",
-      "year": "2019",
-      "level": "国家级",
-      "description": "作品《轻量级协同文档编辑器》获全国总决赛银奖。",
-      "certificate": "/assets/media/award-3.svg"
-    },
-    {
-      "title": "开源中国 · 优秀技术博客作者",
-      "issuer": "开源中国",
-      "year": "2023",
-      "level": "行业奖项",
-      "description": "连续两年发布高质量前端工程实践系列文章。",
-      "certificate": ""
-    }
-  ]
+  "awards": []
 }

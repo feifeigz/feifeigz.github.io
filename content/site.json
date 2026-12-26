@@ -1,10 +1,10 @@
 {
-  "title": "林知行 · 动态简历",
-  "description": "全栈工程师与独立开发者的个人主页：项目专题站、技术博客、经历与荣誉",
-  "keywords": "个人简历,全栈工程师,开源项目,技术博客,作品集",
+  "title": "吕飞 · AI 应用开发实习 · 动态简历",
+  "description": "吕飞的个人动态简历：AI 应用开发方向实践、RAG 知识库与智能体工具调用、视频播放网站与实时聊天项目、技术博客",
+  "keywords": "吕飞,AI应用开发,RAG,Function Calling,Python,Java,实习简历,个人网站",
   "githubUsername": "feifeigz",
   "branch": "main",
-  "footerText": "用热爱打磨产品 · 本站由本地编辑工具生成并推送至 GitHub Pages",
+  "footerText": "持续记录 AI 应用开发的学习与项目过程 · 本站由本地编辑工具生成并推送至 GitHub Pages",
   "beian": "",
   "theme": "auto",
   "locale": "zh-CN"
