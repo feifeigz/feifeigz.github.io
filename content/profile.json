@@ -10,23 +10,95 @@
   "availability": "寻找 AI 应用开发实习机会",
   "bio": "我是江苏科技大学信息安全专业 2024 级本科生，希望从事 AI 应用开发实习。\n\n有前端与 Python 后端的项目实践，做过视频播放网站与实时聊天应用；近阶段转向大模型应用方向，完成 RAG 知识库问答与智能体工具调用两个实践，能够完成从需求、接口到页面联调的流程，并对检索与工具调用效果做简单评测。信息安全背景提供了 Web 安全与身份认证基础。\n\n当前在学 Python 后端与大模型应用开发，习惯用 Markdown 记录学习过程，也把项目与笔记整理在这个个人网站上。",
   "stats": [
-    { "value": "4", "label": "个实践项目" },
-    { "value": "2", "label": "个大模型方向实践" },
-    { "value": "2028", "label": "预计毕业年份" },
-    { "value": "CET-4", "label": "英语水平" }
+    {
+      "value": "4",
+      "label": "个实践项目"
+    },
+    {
+      "value": "2",
+      "label": "个大模型方向实践"
+    },
+    {
+      "value": "2028",
+      "label": "预计毕业年份"
+    },
+    {
+      "value": "CET-4",
+      "label": "英语水平"
+    }
   ],
   "skills": [
-    { "group": "编程语言", "items": ["Python（主要）", "Java（面向对象、Socket、多线程）", "HTML", "CSS", "JavaScript"] },
-    { "group": "大模型应用", "items": ["LLM API 调用", "Prompt 设计", "Function Calling 与工具调用", "上下文管理", "RAG：文档切分、关键词检索、引用与证据不足拒答"] },
-    { "group": "后端与前端", "items": ["Python HTTP 接口（上传、列表、读取）", "文件上传与校验", "前后端联调", "HTML/CSS/JS 页面布局与交互", "video 视频播放、列表与加载/空状态处理"] },
-    { "group": "网络与信息安全", "items": ["Socket 编程与多线程", "消息协议", "在学 Web 安全（XSS、SQL 注入）", "身份认证与密码哈希"] },
-    { "group": "工具与协作", "items": ["Git", "GitHub", "VS Code", "Markdown 笔记", "个人网站（技术博客）"] }
+    {
+      "group": "编程语言",
+      "items": [
+        "Python（主要）",
+        "Java（面向对象、Socket、多线程）",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "group": "大模型应用",
+      "items": [
+        "LLM API 调用",
+        "Prompt 设计",
+        "Function Calling 与工具调用",
+        "上下文管理",
+        "RAG：文档切分、关键词检索、引用与证据不足拒答"
+      ]
+    },
+    {
+      "group": "后端与前端",
+      "items": [
+        "Python HTTP 接口（上传、列表、读取）",
+        "文件上传与校验",
+        "前后端联调",
+        "HTML/CSS/JS 页面布局与交互",
+        "video 视频播放、列表与加载/空状态处理"
+      ]
+    },
+    {
+      "group": "网络与信息安全",
+      "items": [
+        "Socket 编程与多线程",
+        "消息协议",
+        "在学 Web 安全（XSS、SQL 注入）",
+        "身份认证与密码哈希"
+      ]
+    },
+    {
+      "group": "工具与协作",
+      "items": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Markdown 笔记",
+        "个人网站（技术博客）"
+      ]
+    }
   ],
   "socials": [
-    { "label": "GitHub", "url": "https://github.com/feifeigz", "icon": "github" },
-    { "label": "邮箱", "url": "mailto:3034578130@qq.com", "icon": "mail" },
-    { "label": "个人网站", "url": "https://feifeigz.github.io/", "icon": "globe" },
-    { "label": "RSS", "url": "/feed.xml", "icon": "rss" }
+    {
+      "label": "GitHub",
+      "url": "https://github.com/feifeigz",
+      "icon": "github"
+    },
+    {
+      "label": "邮箱",
+      "url": "mailto:3034578130@qq.com",
+      "icon": "mail"
+    },
+    {
+      "label": "个人网站",
+      "url": "https://feifeigz.github.io/",
+      "icon": "globe"
+    },
+    {
+      "label": "RSS",
+      "url": "/feed.xml",
+      "icon": "rss"
+    }
   ],
   "contact": {
     "email": "3034578130@qq.com",
